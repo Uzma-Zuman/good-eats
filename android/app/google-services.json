@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "724959652378",
+    "project_id": "good-eats-75d99",
+    "storage_bucket": "good-eats-75d99.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:724959652378:android:3030fca85f84602eaf7fa3",
+        "android_client_info": {
+          "package_name": "com.example.good_eats"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfHil7NCC8p8qAUo1cuu3CNHGND9uSUtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

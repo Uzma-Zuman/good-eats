@@ -1,0 +1,4 @@
+enum CardSize {
+  small,
+  large,
+}
